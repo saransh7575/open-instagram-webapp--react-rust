@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "OpenInstagram",
+  "short_name": "OpenInstagram",
+  "description": "Fast photography-first social app powered by SQLite WAL and binary WebSocket RPC.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#FFFFFF",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
